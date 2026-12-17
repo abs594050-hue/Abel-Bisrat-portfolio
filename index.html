@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Abel Bisrat - Information Science student and personal trainer in Mekelle, Ethiopia. Portfolio with web projects, skills and contact details.">
+  <title>Abel Bisrat | Information Science Student &amp; Personal Trainer</title>
+
+  <!-- Bootstrap 5, Bootstrap Icons, Google Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="-30% 0px -60% 0px" tabindex="0">
+
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ 1. NAVIGATION BAR ============ -->
+  <header>
+    <nav id="mainNav" class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <span class="brand-mark" aria-hidden="true"></span>Abel Bisrat
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-controls="navMenu"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <button id="themeToggle" class="btn btn-sm theme-toggle" type="button"
+                      aria-pressed="false" aria-label="Switch to dark mode">
+                <i class="bi bi-moon-stars-fill" id="themeIcon" aria-hidden="true"></i>
+                <span id="themeLabel">Dark mode</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 2. HERO SECTION ============ -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <h1 class="hero-name">Abel Bisrat</h1>
+            <p class="hero-role">Information Science student and personal trainer</p>
+            <p class="hero-lead">
+              <span id="greeting">Hello</span>, and welcome to my portfolio. I am a third-year
+              student in Mekelle who builds simple web tools and is preparing for a career
+              in personal training.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#projects" class="btn btn-accent btn-lg">View my projects</a>
+              <a href="#contact" class="btn btn-outline-ink btn-lg">Contact me</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2">
+            <div class="hero-photo mx-auto">
+              <img src="images/profile.jpg" alt="Portrait of Abel Bisrat" width="800" height="800">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motto strip -->
+    <div class="motto" aria-label="My three principles">
+      <div class="container">
+        <ul class="list-unstyled d-flex flex-wrap justify-content-center mb-0">
+          <li>Discipline</li>
+          <li>Consistency</li>
+          <li>Results</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ 3. ABOUT ME ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="row gy-4 gx-lg-5">
+          <div class="col-md-7">
+            <p>
+              I am Abel Bisrat, a third-year Information Science student living in Mekelle,
+              Ethiopia. In my studies I am learning how to build websites with HTML, CSS and
+              JavaScript, and I enjoy turning an idea into something people can actually use
+              in a browser.
+            </p>
+            <p>
+              Outside the classroom I work as a personal trainer. Training taught me that
+              progress comes from showing up every day, and I bring the same habit to coding:
+              small steps, practised often. I also like drawing and interior design, which
+              help me think about layout and space.
+            </p>
+            <p class="mb-0">
+              My goal is to combine both worlds: build useful digital tools for fitness and
+              health, such as calculators and workout planners, and grow into a trainer who
+              can offer clients both coaching and technology.
+            </p>
+          </div>
+
+          <div class="col-md-5">
+            <div class="info-card">
+              <h3 class="h5 mb-3">Quick facts</h3>
+              <dl class="mb-0">
+                <div class="info-row"><dt>Study</dt><dd>Information Science, 3rd year</dd></div>
+                <div class="info-row"><dt>Career</dt><dd>Personal trainer</dd></div>
+                <div class="info-row"><dt>Location</dt><dd>Mekelle, Ethiopia</dd></div>
+                <div class="info-row"><dt>Languages</dt><dd>English, Amharic</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4a. SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="row gy-5 gx-lg-5">
+          <div class="col-md-7">
+            <h3 class="h5 mb-4">Web development</h3>
+
+            <div class="skill">
+              <div class="d-flex justify-content-between">
+                <span id="skill-html">HTML</span><span>80%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-labelledby="skill-html"
+                   aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="d-flex justify-content-between">
+                <span id="skill-css">CSS</span><span>65%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-labelledby="skill-css"
+                   aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 65%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="d-flex justify-content-between">
+                <span id="skill-js">JavaScript</span><span>50%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-labelledby="skill-js"
+                   aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 50%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-5">
+            <h3 class="h5 mb-4">Creative and personal</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge skill-badge"><i class="bi bi-pencil-fill me-1" aria-hidden="true"></i>Drawing</span>
+              <span class="badge skill-badge"><i class="bi bi-house-door-fill me-1" aria-hidden="true"></i>Interior design</span>
+              <span class="badge skill-badge"><i class="bi bi-heart-pulse-fill me-1" aria-hidden="true"></i>Personal training</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4b. PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="row gy-4">
+
+          <!-- Project 1: BMI -->
+          <div class="col-md-6">
+            <article class="card project-card h-100">
+              <img src="images/bmi-chart.jpg" class="card-img-top" alt="Body mass index chart showing underweight, normal, overweight and obesity ranges" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">BMI calculator</h3>
+                <p class="card-text">
+                  Enter your weight and height to get your body mass index and see which
+                  range it falls into, from underweight to obesity.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="badge tech-badge">HTML5</span>
+                  <span class="badge tech-badge">CSS3</span>
+                  <span class="badge tech-badge">Bootstrap 5</span>
+                  <span class="badge tech-badge">JavaScript</span>
+                </div>
+                <button type="button" class="btn btn-accent mt-auto align-self-start"
+                        data-bs-toggle="modal" data-bs-target="#bmiModal">Try the calculator</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: Workout plan -->
+          <div class="col-md-6">
+            <article class="card project-card h-100">
+              <img src="images/workout-plan.jpg" class="card-img-top" alt="Abel Fits personal trainer banner" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Workout plan generator</h3>
+                <p class="card-text">
+                  Pick a goal, an experience level and how many days you can train. The tool
+                  builds a weekly plan with exercises, sets and reps.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="badge tech-badge">HTML5</span>
+                  <span class="badge tech-badge">CSS3</span>
+                  <span class="badge tech-badge">Bootstrap 5</span>
+                  <span class="badge tech-badge">JavaScript</span>
+                </div>
+                <button type="button" class="btn btn-accent mt-auto align-self-start"
+                        data-bs-toggle="modal" data-bs-target="#workoutModal">Build a plan</button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. CONTACT ============ -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="row gy-5 gx-lg-5">
+
+          <div class="col-lg-5">
+            <p>Want to work together or ask about training? Send me a message or reach me directly.</p>
+            <ul class="list-unstyled contact-list">
+              <li><i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                <a href="mailto:bamlakmichael7802@gmail.com">bamlakmichael7802@gmail.com</a></li>
+              <li><i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                <a href="tel:+251978190202">0978 190 202</a></li>
+              <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                <span>Mekelle, Ethiopia</span></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="fullName" class="form-label">Full name</label>
+                <input type="text" class="form-control" id="fullName" name="fullName" autocomplete="name">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" name="email" autocomplete="email">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5"></textarea>
+              </div>
+              <button type="submit" class="btn btn-accent">Send message</button>
+              <p id="formFeedback" class="mt-3 mb-0 fw-semibold" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 6. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-md-8">
+          <ul class="list-unstyled footer-links mb-0">
+            <li><i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              <a href="mailto:bamlakmichael7802@gmail.com">bamlakmichael7802@gmail.com</a></li>
+            <!-- TODO: replace these two links with Abel's own profile URLs -->
+            <li><i class="bi bi-github" aria-hidden="true"></i>
+              <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><i class="bi bi-linkedin" aria-hidden="true"></i>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="#home" class="btn btn-sm btn-accent"><i class="bi bi-arrow-up" aria-hidden="true"></i> Back to top</a>
+        </div>
+      </div>
+      <hr>
+      <p class="mb-0 small">&copy; <span id="year">2026</span> Abel Bisrat. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: BMI CALCULATOR ============ -->
+  <div class="modal fade" id="bmiModal" tabindex="-1" aria-labelledby="bmiModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h4" id="bmiModalTitle">BMI calculator</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="bmiForm" novalidate>
+            <div class="row g-3">
+              <div class="col-6">
+                <label for="bmiWeight" class="form-label">Weight (kg)</label>
+                <input type="number" class="form-control" id="bmiWeight" min="1" step="0.1" inputmode="decimal">
+              </div>
+              <div class="col-6">
+                <label for="bmiHeight" class="form-label">Height (cm)</label>
+                <input type="number" class="form-control" id="bmiHeight" min="1" step="0.1" inputmode="decimal">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-accent mt-3">Calculate BMI</button>
+          </form>
+          <div id="bmiResult" class="result-box mt-3" role="status" aria-live="polite"></div>
+          <p class="small text-secondary mt-3 mb-0">
+            BMI is a general guide only. It does not measure body fat or muscle, so talk to a
+            health professional for personal advice.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: WORKOUT PLAN ============ -->
+  <div class="modal fade" id="workoutModal" tabindex="-1" aria-labelledby="workoutModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h4" id="workoutModalTitle">Workout plan generator</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="workoutForm">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label for="planGoal" class="form-label">Goal</label>
+                <select id="planGoal" class="form-select">
+                  <option value="fatLoss">Lose fat</option>
+                  <option value="muscle">Build muscle</option>
+                  <option value="fit">Stay fit</option>
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label for="planLevel" class="form-label">Level</label>
+                <select id="planLevel" class="form-select">
+                  <option value="beginner">Beginner</option>
+                  <option value="intermediate">Intermediate</option>
+                  <option value="advanced">Advanced</option>
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label for="planDays" class="form-label">Days per week</label>
+                <select id="planDays" class="form-select">
+                  <option value="3">3 days</option>
+                  <option value="4">4 days</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-accent mt-3">Create my plan</button>
+          </form>
+          <div id="planResult" class="mt-4" aria-live="polite"></div>
+          <p class="small text-secondary mt-3 mb-0">
+            This is a general plan. Warm up for 5 minutes first, and see a doctor before
+            starting if you have any health condition.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS bundle, then our script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
